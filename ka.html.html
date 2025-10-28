@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>For You, My Love</title>
+  <style>
+
+img{
+width: 400px;
+height: auto;
+border-radius: 10px;
+margin: 10px;
+
+
+}
+
+
+
+  </style>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Georgia', serif;
+      background: linear-gradient(to bottom right, #ffe6f0, #fff0f5);
+      color: #5c2c2c;
+      text-align: center;
+    }
+    header {
+      padding: 60px 20px;
+    }
+    h1 {
+      font-size: 3em;
+      margin-bottom: 10px;
+    }
+    p {
+      font-size: 1.2em;
+      max-width: 600px;
+      margin: 0 auto 30px;
+    }
+    .gallery {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin: 40px 0;
+    }
+    .gallery img {
+      width: 200px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+    .love-letter {
+      background-color: #fff;
+      padding: 30px;
+      margin: 40px auto;
+      max-width: 700px;
+      border-radius: 15px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+    .surprise {
+      margin: 40px;
+    }
+    button {
+      background-color: #ff4d6d;
+      color: white;
+      border: none;
+      padding: 15px 30px;
+      font-size: 1em;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    #hiddenMessage {
+      display: none;
+      margin-top: 20px;
+      font-size: 1.4em;
+      color: #c70039;
+    }
+    footer {
+      margin: 50px 0;
+      font-size: 1em;
+      color: #7a3b3b;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>For You, My Love</h1>
+    <p>This website is a gift — a little corner of the internet just for you.</p>
+  </header>
+
+  <section class="gallery">
+    <img src="image.html.jpg" alt=" You" />
+    <img src="1000005321[1].jpg"alt="My" />
+    <img src="1000004128[1].jpg" alt="Love " />
+  </section>
+
+  <section class="love-letter">
+    <h2>My Love Letter</h2>
+    <p>
+      Every day with you is a blessing. You are my sunshine, my joy, my everything. I made this site to remind you how deeply loved you are — today and always.
+    </p>
+  </section>
+
+  <section class="surprise">
+    <button onclick="document.getElementById('hiddenMessage').style.display='block'">Click for a surprise 💖</button>
+    <div id="hiddenMessage">You are my forever. I love you more than words can say.</div>
+  </section>
+
+  <footer>
+    This site will always be here, just like my love for you.
+  </footer>
+</body>
+</html>
